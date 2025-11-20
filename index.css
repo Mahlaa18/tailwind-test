@@ -1,18 +1,18 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
 
 @theme {
-  --color-back: #fff3b0 ;
+  --color-back: #e8ac65 ;
   --color-button: rgba(158, 42, 43, 1) ;
   --bg-button: #da627d ;
   --color-red: rgba(84, 8, 4, 1) ;
   --color-fall:rgba(55, 6, 23, 1) ;
   --color-text: rgba(51, 92, 103, 1);
-  --shadow-mine: -14px 0px 29px 10px rgba(255,255,255,0.4) ;
-  --shadow-inputs: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  --shadow-mine: -14px 0px 29px 10px rgba(0,0,0,0.4) ;
   --shadow-button: rgba(0, 0, 0, 0.24) 0px 3px 8px;
-  --font-Poiret: "Josefin Sans", sans-serif; 
-  --text-title: 2rem; 
+  --font-Poiret: "Italianno", cursive;; 
+  --text-title: 2rem;
+  --shadow-box: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
 }
 .hover\:bg-fall{
   &:hover {
