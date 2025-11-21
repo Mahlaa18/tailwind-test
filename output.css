@@ -1,4 +1,5 @@
 /*! tailwindcss v4.1.17 | MIT License | https://tailwindcss.com */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
 @layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
@@ -10,21 +11,18 @@
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
-    --container-2xl: 42rem;
     --font-weight-bold: 700;
-    --radius-lg: 0.5rem;
-    --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
-    --color-back: #e8ac65;
-    --color-button: rgba(158, 42, 43, 1);
+    --color-back: #E0C097;
+    --color-button: rgba(143, 37, 12, 1);
     --color-fall: rgba(55, 6, 23, 1);
-    --color-text: rgba(51, 92, 103, 1);
-    --font-Poiret: "Italianno", cursive;
-    --text-title: 2rem;
+    --color-text: rgba(92, 61, 46, 1);
+    --font-Poiret: "Caveat", cursive;
+    --text-title: 3rem;
   }
 }
 @layer base {
@@ -182,20 +180,20 @@
   .mt-10 {
     margin-top: calc(var(--spacing) * 10);
   }
-  .mt-20 {
-    margin-top: calc(var(--spacing) * 20);
-  }
   .mr-0 {
     margin-right: calc(var(--spacing) * 0);
+  }
+  .ml-3 {
+    margin-left: calc(var(--spacing) * 3);
+  }
+  .ml-8 {
+    margin-left: calc(var(--spacing) * 8);
   }
   .ml-37 {
     margin-left: calc(var(--spacing) * 37);
   }
   .flex {
     display: flex;
-  }
-  .table {
-    display: table;
   }
   .h-14 {
     height: calc(var(--spacing) * 14);
@@ -218,14 +216,8 @@
   .w-120 {
     width: calc(var(--spacing) * 120);
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .cursor-pointer {
     cursor: pointer;
-  }
-  .resize {
-    resize: both;
   }
   .flex-row {
     flex-direction: row;
@@ -245,15 +237,9 @@
   .rounded-full {
     border-radius: calc(infinity * 1px);
   }
-  .rounded-lg {
-    border-radius: var(--radius-lg);
-  }
-  .rounded-xl {
-    border-radius: var(--radius-xl);
-  }
-  .rounded-l {
-    border-top-left-radius: 0.25rem;
-    border-bottom-left-radius: 0.25rem;
+  .rounded-l-2xl {
+    border-top-left-radius: var(--radius-2xl);
+    border-bottom-left-radius: var(--radius-2xl);
   }
   .border {
     border-style: var(--tw-border-style);
@@ -272,8 +258,8 @@
   .bg-button {
     background-color: var(--color-button);
   }
-  .bg-\[url\(\/pic\/background\.png\)\] {
-    background-image: url(/pic/background.png);
+  .bg-\[url\(\/pic\/back\.png\)\] {
+    background-image: url(/pic/back.png);
   }
   .bg-cover {
     background-size: cover;
@@ -299,6 +285,9 @@
   .text-\[20px\] {
     font-size: 20px;
   }
+  .text-\[23px\] {
+    font-size: 23px;
+  }
   .text-title {
     font-size: var(--text-title);
   }
@@ -312,9 +301,6 @@
   .text-white {
     color: var(--color-white);
   }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-box {
     --tw-shadow: var(--tw-shadow-color, rgba(0, 0, 0, 0.25)) 0px 14px 28px, var(--tw-shadow-color, rgba(0, 0, 0, 0.22)) 0px 10px 10px;
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
@@ -326,10 +312,6 @@
   .shadow-mine {
     --tw-shadow: -14px 0px 29px 10px var(--tw-shadow-color, rgba(0,0,0,0.4));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   .transition {
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
@@ -354,13 +336,42 @@
       }
     }
   }
-  .sm\:flex-row {
-    @media (width >= 40rem) {
-      flex-direction: row;
+  .phone\:max-lg\:mt-2 {
+    @media (width >= 400px) {
+      @media (width < 64rem) {
+        margin-top: calc(var(--spacing) * 2);
+      }
+    }
+  }
+  .phone\:max-lg\:h-105 {
+    @media (width >= 400px) {
+      @media (width < 64rem) {
+        height: calc(var(--spacing) * 105);
+      }
+    }
+  }
+  .phone\:max-lg\:flex-col {
+    @media (width >= 400px) {
+      @media (width < 64rem) {
+        flex-direction: column;
+      }
+    }
+  }
+  .phone\:max-lg\:justify-end {
+    @media (width >= 400px) {
+      @media (width < 64rem) {
+        justify-content: flex-end;
+      }
+    }
+  }
+  .phone\:max-lg\:rounded-2xl {
+    @media (width >= 400px) {
+      @media (width < 64rem) {
+        border-radius: var(--radius-2xl);
+      }
     }
   }
 }
-@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
 .hover\:bg-fall {
   &:hover {
     background-color: var(--color-fall);
@@ -440,11 +451,6 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @property --tw-duration {
   syntax: "*";
   inherits: false;
@@ -468,7 +474,6 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
       --tw-duration: initial;
     }
   }

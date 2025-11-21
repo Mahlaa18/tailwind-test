@@ -1,18 +1,20 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
 
 @theme {
-  --color-back: #e8ac65 ;
-  --color-button: rgba(158, 42, 43, 1) ;
+  --color-back: #E0C097 ;
+  --color-button: rgba(143, 37, 12, 1) ;
   --bg-button: #da627d ;
   --color-red: rgba(84, 8, 4, 1) ;
   --color-fall:rgba(55, 6, 23, 1) ;
-  --color-text: rgba(51, 92, 103, 1);
+  --color-text: rgba(92, 61, 46, 1);
   --shadow-mine: -14px 0px 29px 10px rgba(0,0,0,0.4) ;
   --shadow-button: rgba(0, 0, 0, 0.24) 0px 3px 8px;
-  --font-Poiret: "Italianno", cursive;; 
-  --text-title: 2rem;
+  --font-Poiret: "Caveat", cursive;
+  --text-title: 3rem;
   --shadow-box: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+  --breakpoint-phone: 400px;
 }
 .hover\:bg-fall{
   &:hover {
